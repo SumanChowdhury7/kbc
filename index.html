@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kaun Banega CodePati</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="start-screen active">
+        <h1>Kaun Banega CodePati</h1>
+        <button id="startBtn">Start Quiz</button>
+      </div>
+
+      <div class="quiz-screen">
+        <div class="progress-wrapper">
+          <div class="progress-bar"></div>
+        </div>
+
+        <div class="top">
+          <span id="progress">1 / 5</span>
+          <span id="score-view">0</span>
+          <div class="timer-box">
+            <span id="timer">15</span>
+          </div>
+        </div>
+
+        <h2 id="question">Question text</h2>
+
+        <div class="options">
+          <button class="option"></button>
+          <button class="option"></button>
+          <button class="option"></button>
+          <button class="option"></button>
+        </div>
+      </div>
+
+      <div class="result-screen">
+        <h2>Your Score</h2>
+        <p id="score">0</p>
+        <button id="restartBtn">Restart</button>
+      </div>
+    </div>
+
+    <script src="question.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
